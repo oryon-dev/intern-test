@@ -1,0 +1,86 @@
+---
+---
+
+<article class="profile-card">
+
+    <img
+        src="https://via.placeholder.com/150"
+        alt="Foto de José Ángel"
+    >
+
+    <section>
+        <h1>Jose Angel Jesus Couoh Chuc</h1>
+
+        <p>
+            Estudiante de Tecnologías de la Información y Comunicación
+            interesado en el desarrollo web y la tecnología.
+        </p>
+    </section>
+
+    <button id="dark-mode-btn">
+        Modo oscuro
+    </button>
+
+</article>
+
+<style>
+    .profile-card {
+        width: 350px;
+        padding: 30px;
+        background-color: white;
+        border-radius: 20px;
+        text-align: center;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        color: #333;
+    }
+
+    .profile-card img {
+        width: 150px;
+        height: 150px;
+        border-radius: 50%;
+        margin-bottom: 20px;
+    }
+
+    .profile-card h1 {
+        margin-bottom: 10px;
+    }
+
+    .profile-card p {
+        color: #555;
+        line-height: 1.5;
+    }
+
+    #dark-mode-btn {
+        margin-top: 20px;
+        padding: 10px 20px;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        background-color: #333;
+        color: white;
+    }
+
+    .profile-card.dark-theme {
+        background-color: #222;
+        color: white;
+    }
+
+    .profile-card.dark-theme h1 {
+        color: white;
+    }
+
+    .profile-card.dark-theme p {
+        color: #ddd;
+    }
+</style>
+
+<script>
+    const boton = document.querySelector("#dark-mode-btn");
+    const tarjeta = document.querySelector(".profile-card");
+
+    function cambiarModo() {
+        tarjeta?.classList.toggle("dark-theme");
+    }
+
+    boton?.addEventListener("click", cambiarModo);
+</script>
